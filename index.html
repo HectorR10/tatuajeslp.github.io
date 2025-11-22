@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tatuajes LP</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #000;
+        }
+        header {
+            background: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+            background: #e6e6e6;
+        }
+        nav a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .videos iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 5px;
+        }
+        .contact {
+            background: #f2f2f2;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            color: #fff;
+            margin-top: 40px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>Tatuajes LP</header>
+
+<nav>
+    <a href="#galeria">Galería</a>
+    <a href="#videos">Videos</a>
+    <a href="#sobre">Sobre mí</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="galeria">
+    <h2>Galería de Tatuajes</h2>
+    <p>Aquí podrás ver algunos de mis trabajos recientes.</p>
+    <div class="gallery">
+        <!-- Reemplaza estas imágenes -->
+        <img src="img/tatuaje1.jpg" alt="Tatuaje 1">
+        <img src="img/tatuaje2.jpg" alt="Tatuaje 2">
+        <img src="img/tatuaje3.jpg" alt="Tatuaje 3">
+        <img src="img/tatuaje4.jpg" alt="Tatuaje 4">
+    </div>
+</section>
+
+<section id="videos">
+    <h2>Videos</h2>
+    <p>Algunos videos del proceso y resultados.</p>
+    <div class="videos">
+        <!-- Reemplaza con links de YouTube -->
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="sobre">
+    <h2>Sobre mí</h2>
+    <p>Soy artista del tatuaje con experiencia en estilos como realismo, sombreado y línea fina. En Tatuajes LP ofrezco trabajos profesionales con enfoque en detalle, higiene y estilo personalizado.</p>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <div class="contact">
+        <p><strong>Agenda tu cita o pide informes:</strong></p>
+        <p>WhatsApp: <a class="btn" href="https://wa.me/5210000000000" target="_blank">Enviar mensaje</a></p>
+        <p>Ubicación del estudio:</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d0!2d0!3d0" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+        <h3>Formulario de contacto</h3>
+        <form>
+            <input type="text" placeholder="Tu nombre" required style="width:100%; padding:10px; margin-bottom:10px;">
+            <input type="email" placeholder="Tu correo" required style="width:100%; padding:10px; margin-bottom:10px;">
+            <textarea placeholder="Mensaje" required style="width:100%; padding:10px; height:120px;"></textarea>
+            <br><br>
+            <button class="btn">Enviar</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2025 Tatuajes LP — Todos los derechos reservados
+</footer>
+
+</body>
+</html>
